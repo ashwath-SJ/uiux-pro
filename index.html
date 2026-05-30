@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Banking Super Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">DB</div>
+        <div>
+          <h1>Digital Banking</h1>
+          <p>Super Dashboard for payments, loans, investments, and cards</p>
+        </div>
+      </div>
+      <div class="user-panel">
+        <span>Welcome back, Jordan</span>
+        <button class="btn-primary">Secure Profile</button>
+      </div>
+    </header>
+
+    <nav class="nav-tabs">
+      <button class="tab active" data-panel="overview">Overview</button>
+      <button class="tab" data-panel="payments">Payments</button>
+      <button class="tab" data-panel="loans">Loans</button>
+      <button class="tab" data-panel="investments">Investments</button>
+      <button class="tab" data-panel="cards">Cards</button>
+    </nav>
+
+    <main>
+      <section class="panel active" id="overview">
+        <div class="summary-grid">
+          <article class="card accent">
+            <h2>$24,820</h2>
+            <p>Available Balance</p>
+          </article>
+          <article class="card">
+            <h2>$2,450</h2>
+            <p>Monthly Spend</p>
+          </article>
+          <article class="card">
+            <h2>$18,000</h2>
+            <p>Loan Outstanding</p>
+          </article>
+          <article class="card">
+            <h2>$47,200</h2>
+            <p>Investment Value</p>
+          </article>
+        </div>
+
+        <div class="layout-two-column">
+          <section class="panel-card">
+            <div class="section-header">
+              <h3>Transaction Activity</h3>
+              <span>Real-time payment clarity</span>
+            </div>
+            <table>
+              <thead>
+                <tr>
+                  <th>Flow</th>
+                  <th>Amount</th>
+                  <th>Status</th>
+                  <th>Category</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Payroll deposit</td>
+                  <td>+$8,700</td>
+                  <td class="status success">Completed</td>
+                  <td>Income</td>
+                </tr>
+                <tr>
+                  <td>Card payment</td>
+                  <td>-$320</td>
+                  <td class="status success">Completed</td>
+                  <td>Cards</td>
+                </tr>
+                <tr>
+                  <td>Loan installment</td>
+                  <td>-$740</td>
+                  <td class="status pending">Pending</td>
+                  <td>Loans</td>
+                </tr>
+                <tr>
+                  <td>Investment transfer</td>
+                  <td>+$1,200</td>
+                  <td class="status success">Completed</td>
+                  <td>Investments</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+<section class="features">
+
+<div class="feature-card">
+<h3>Revenue Analytics</h3>
+<p>Track MRR, ARR and revenue growth.</p>
+</div>
+
+<div class="feature-card">
+<h3>Operations Dashboard</h3>
+<p>Monitor business performance in real time.</p>
+</div>
+
+<div class="feature-card">
+<h3>Custom Widgets</h3>
+<p>Personalize dashboards for every role.</p>
+</div>
+
+</section>
+
+      <section class="panel" id="cards">
+        <div class="panel-card">
+          <div class="section-header">
+            <h3>Cards</h3>
+            <span>Card controls designed for safety and speed.</span>
+          </div>
+          <div class="card-grid">
+            <article>
+              <h4>Visa Platinum</h4>
+              <p>Limit: $15,000</p>
+              <span class="tag active">Active</span>
+            </article>
+            <article>
+              <h4>Mastercard Reserve</h4>
+              <p>Limit: $12,000</p>
+              <span class="tag paused">Paused</span>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
